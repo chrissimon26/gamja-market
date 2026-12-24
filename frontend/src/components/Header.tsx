@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { AuthMenu } from "@/features/auth/AuthMenu";
 
 export function Header() {
   return (
@@ -12,6 +13,7 @@ export function Header() {
           <Link href="/requests" className="nav-link">구매요청</Link>
         </nav>
         <Link href="/requests" className="header-cta">요청 둘러보기 <span aria-hidden="true">↗</span></Link>
+        <AuthMenu />
       </div>
     </header>
   );
